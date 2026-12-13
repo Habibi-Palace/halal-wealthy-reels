@@ -4,3 +4,4 @@
 - 2026-12-10: What if your next raise did not make you any richer (lifestyle creep, split the raise, 2026-12-10-raise-no-richer.mp4)
 - 2026-12-11: What if money was leaving your account while you sleep (forgotten subscriptions, 2026-12-11-forgotten-subscriptions.mp4)
 - 2026-12-12: What if price tags showed hours instead of dollars (earning vs spending, 2026-12-12-price-tags-in-hours.mp4)
+- 2026-12-13: What if giving came first in your budget, not last (giving charity, 2026-12-13-giving-first.mp4)
