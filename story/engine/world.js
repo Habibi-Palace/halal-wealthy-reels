@@ -32,13 +32,13 @@ export function makeWorld(scene, sign) {
     scene.add(box(2.1, 2.9, .1, glow('#f3dcc0', .42), i * 2.35, 1.75, -5.86, .03));
     scene.add(box(.1, 2.9, .12, mat('#4a4450'), i * 2.35, 1.75, -5.8, .02));
   }
-  scene.add(box(17.2, 1.5, .8, mat('#123d31'), 0, 5.1, -6.05));
-  scene.add(box(17, .5, .6, mat('#2a2630'), 0, 4.45, -6.2));
-  const name = label(8.2, .86, 1024, '#123d31', [['BIG APPLE AUTO', .54, .78, '#f1e3b5']]); name.position.set(0, 5.2, -5.62); scene.add(name);
+  scene.add(box(17.2, 1.5, .8, mat('#123d31'), 0, 6.0, -6.05));
+  scene.add(box(17, 1.3, .6, mat('#2a2630'), 0, 4.85, -6.2));
+  const name = label(8.2, .86, 1024, '#123d31', [['BIG APPLE AUTO', .54, .78, '#f1e3b5']]); name.position.set(0, 6.1, -5.62); scene.add(name);
   // string flags
   const fc = ['#d8343b', '#e9b43a', '#2f66c9', '#c9b8e8'];
   for (let row = 0; row < 2; row++) for (let i = 0; i < 40; i++) {
-    const x = -10 + i * .52, y = 4.3 + row * 1.85 - Math.sin((i % 10) / 10 * Math.PI) * .2;
+    const x = -10 + i * .52, y = 5.15 + row * 1.9 - Math.sin((i % 10) / 10 * Math.PI) * .2;
     const s = new THREE.Shape(); s.moveTo(-.17, 0); s.lineTo(.17, 0); s.lineTo(0, -.38);
     const f = new THREE.Mesh(new THREE.ShapeGeometry(s), mat(fc[(i + row) % 4], { side: THREE.DoubleSide })); f.position.set(x, y, -5.3 - row * .1); scene.add(f);
   }
@@ -55,11 +55,19 @@ export function makeWorld(scene, sign) {
   const board = new THREE.Group();
   board.add(box(1.9, 1.15, .1, mat('#f0c93c'), 0, 0, 0, .05));
   const face = label(1.76, 1.02, 512, '#f6d857', sign); face.position.z = .056; board.add(face);
-  board.add(box(.09, 3.8, .09, mat('#55535c'), 0, -2.4, 0, .03));
-  board.position.set(0, 3.9, -2.8); board.scale.setScalar(.82); scene.add(board);
+  board.add(box(.09, 5.2, .09, mat('#55535c'), 0, -3.1, 0, .03));
+  board.position.set(0, 4.7, -2.8); board.scale.setScalar(.82); scene.add(board);
   for (const [x, y, c] of [[-1.3, 2.9, '#e9b43a'], [-1.65, 2.6, '#d8343b'], [6, 3.2, '#2f66c9'], [6.35, 2.9, '#d8343b']]) {
     const b = new THREE.Mesh(new THREE.SphereGeometry(.24, 20, 16), mat(c, { roughness: .15 })); b.scale.y = 1.2; b.position.set(x, y, -2.9); b.castShadow = true; scene.add(b);
     scene.add(box(.015, y - .3, .015, mat('#999999'), x, (y - .3) / 2, -2.9, .004));
+  }
+  // street, lamp posts and side towers (seen in the opening crane shot)
+  for (let i = -12; i <= 12; i++) { const m = box(1.1, .02, .16, glow('#d9c98a', .5), i * 2, .012, 8.6, .004); scene.add(m); }
+  scene.add(box(52, .14, .35, mat('#8b8fa6'), 0, .05, 7.2, .03));
+  for (const x of [-9.5, -5.8, 5.8, 9.5]) { scene.add(box(.12, 5.4, .12, mat('#2b2b33'), x, 2.7, 6.6, .04)); scene.add(box(.5, .22, .5, glow('#ffe0a0', 2.2), x, 5.45, 6.6, .08)); const l = new THREE.PointLight('#ffc870', 9, 9, 1.8); l.position.set(x, 5.1, 6.6); if (Math.abs(x) < 7) scene.add(l); }
+  for (const side of [-1, 1]) for (let i = 0; i < 4; i++) {
+    const h = 6 + rnd() * 8, t = canvasTex(64, 128, g => { g.fillStyle = '#1b1c34'; g.fillRect(0, 0, 64, 128); for (let y = 6; y < 124; y += 11) for (let x = 5; x < 60; x += 12) { g.fillStyle = rnd() < .4 ? '#ffd98a' : '#2b3050'; g.fillRect(x, y, 6, 6); } });
+    const b = new THREE.Mesh(new THREE.BoxGeometry(3, h, 3), new THREE.MeshBasicMaterial({ map: t })); b.position.set(side * (13.5 + rnd() * 2), h / 2, -9 + i * 4.2); scene.add(b);
   }
   // lights
   scene.add(new THREE.HemisphereLight('#a9b8ff', '#4a2c3a', 1.25));

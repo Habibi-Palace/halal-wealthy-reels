@@ -33,11 +33,11 @@ function eye(x, skin, style) {
   g.position.x = x; g.userData = { iris, lid }; return g;
 }
 function arm(side, sleeve, skin) {
-  const sh = new THREE.Group(); sh.position.set(side * .86, 2.55, 0);
-  sh.add(box(.46, .8, .52, sleeve, side * .06, -.32, 0, .16));
-  const el = new THREE.Group(); el.position.set(side * .06, -.66, 0); sh.add(el);
-  el.add(box(.42, .66, .46, sleeve, 0, -.28, 0, .14));
-  const hand = new THREE.Group(); hand.position.y = -.72; el.add(hand);
+  const sh = new THREE.Group(); sh.position.set(side * .82, 2.58, 0);
+  sh.add(box(.4, .98, .46, sleeve, side * .06, -.4, 0, .15));
+  const el = new THREE.Group(); el.position.set(side * .06, -.84, 0); sh.add(el);
+  el.add(box(.36, .84, .4, sleeve, 0, -.36, 0, .13));
+  const hand = new THREE.Group(); hand.position.y = -.9; el.add(hand);
   hand.add(box(.36, .3, .38, skin, 0, 0, 0, .11));
   for (let i = 0; i < 3; i++) hand.add(box(.37, .03, .02, mat('#7a4a30'), 0, -.07 + i * .07, .19, .005));
   hand.add(box(.12, .18, .14, skin, -side * .18, .03, .12, .05));
@@ -51,31 +51,34 @@ export function makeChar(kind) {
   const top = mat(taz ? '#1b1a1f' : '#e86a12', { roughness: taz ? .55 : .85 });
   const pants = mat(taz ? '#141318' : '#2f5fa8');
   const shoes = mat(taz ? '#0d0c10' : '#f1efe9', { roughness: .35 });
-  for (const s of [-1, 1]) {
-    body.add(box(.6, 1.2, .64, pants, s * .34, .82, 0, .1));
-    body.add(box(.64, .26, .86, shoes, s * .34, .13, .1, .1));
-  }
-  body.add(box(1.34, 1.4, .76, top, 0, 2.05, 0, .14));
+  const legs = [-1, 1].map(s => {
+    const hip = new THREE.Group(); hip.position.set(s * .31, 2.27, 0); body.add(hip);
+    hip.add(box(.52, 2.05, .56, pants, 0, -1.03, 0, .1));
+    hip.add(box(.58, .26, .86, shoes, 0, -2.14, .12, .1));
+    return hip;
+  });
+  const upper = new THREE.Group(); upper.position.y = .85; body.add(upper);
+  upper.add(box(1.24, 1.42, .72, top, 0, 2.05, 0, .14));
   if (taz) {
-    for (const s of [-1, 1]) body.add(box(.55, .95, .2, top, s * .42, 1.08, .34, .06)); // coat skirt
+    for (const s of [-1, 1]) upper.add(box(.55, .95, .2, top, s * .42, 1.08, .34, .06)); // coat skirt
     const v = new THREE.Shape(); v.moveTo(-.3, .72); v.lineTo(.3, .72); v.lineTo(0, -.18);
-    const vm = new THREE.Mesh(new THREE.ShapeGeometry(v), mat('#6d1b2c')); vm.position.set(0, 2, .385); body.add(vm);
-    body.add(box(.025, .7, .02, mat('#c9c9cf', { metalness: .8, roughness: .3 }), 0, 2.35, .39, .004));
-    for (const s of [-1, 1]) { const l = box(.2, .98, .08, mat('#26242c', { roughness: .45 }), s * .28, 2.3, .41, .03); l.rotation.z = -s * .31; body.add(l); }
-    body.add(box(1.4, .17, .82, mat('#232128', { roughness: .4 }), 0, 1.56, 0, .04));
-    body.add(box(.24, .19, .05, mat('#d6d8de', { metalness: .9, roughness: .25 }), 0, 1.56, .42, .02));
-    body.add(box(.13, .09, .06, mat('#1b1a1f'), 0, 1.56, .43, .01));
+    const vm = new THREE.Mesh(new THREE.ShapeGeometry(v), mat('#6d1b2c')); vm.position.set(0, 2, .385); upper.add(vm);
+    upper.add(box(.025, .7, .02, mat('#c9c9cf', { metalness: .8, roughness: .3 }), 0, 2.35, .39, .004));
+    for (const s of [-1, 1]) { const l = box(.2, .98, .08, mat('#26242c', { roughness: .45 }), s * .28, 2.3, .41, .03); l.rotation.z = -s * .31; upper.add(l); }
+    upper.add(box(1.4, .17, .82, mat('#232128', { roughness: .4 }), 0, 1.56, 0, .04));
+    upper.add(box(.24, .19, .05, mat('#d6d8de', { metalness: .9, roughness: .25 }), 0, 1.56, .42, .02));
+    upper.add(box(.13, .09, .06, mat('#1b1a1f'), 0, 1.56, .43, .01));
   } else {
-    body.add(box(1.38, .2, .8, mat('#c4540a', { roughness: .9 }), 0, 1.42, 0, .06));
-    body.add(box(.92, .4, .06, mat('#d35d0c', { roughness: .9 }), 0, 1.75, .39, .03));
-    body.add(box(1.02, .3, .9, mat('#d35d0c', { roughness: .9 }), 0, 2.76, -.04, .12));
-    for (const s of [-1, 1]) body.add(box(.055, .62, .055, mat('#f4f1ea'), s * .17, 2.42, .43, .02));
+    upper.add(box(1.38, .2, .8, mat('#c4540a', { roughness: .9 }), 0, 1.42, 0, .06));
+    upper.add(box(.92, .4, .06, mat('#d35d0c', { roughness: .9 }), 0, 1.75, .39, .03));
+    upper.add(box(1.02, .3, .9, mat('#d35d0c', { roughness: .9 }), 0, 2.76, -.04, .12));
+    for (const s of [-1, 1]) upper.add(box(.055, .62, .055, mat('#f4f1ea'), s * .17, 2.42, .43, .02));
     const nyc = textPlane(.86, .34, 256, (g, w, h) => { g.font = `700 ${h * .9}px Cap`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 8; g.strokeStyle = '#3a2410'; g.strokeText('NYC', w / 2, h / 2 + 4); g.fillStyle = '#fff'; g.fillText('NYC', w / 2, h / 2 + 4); });
-    nyc.position.set(0, 2.16, .442); body.add(nyc);
+    nyc.position.set(0, 2.16, .442); upper.add(nyc);
   }
-  const armL = arm(-1, top, skin), armR = arm(1, top, skin); body.add(armL.sh, armR.sh);
+  const armL = arm(-1, top, skin), armR = arm(1, top, skin); upper.add(armL.sh, armR.sh);
 
-  const head = new THREE.Group(); head.position.y = 2.8; body.add(head);
+  const head = new THREE.Group(); head.position.y = 2.78; head.scale.setScalar(.88); upper.add(head);
   head.add(box(1.12, 1.04, .98, skin, 0, .56, 0, .16));
   const eyes = [eye(-.24, skinC, kind), eye(.24, skinC, kind)];
   eyes.forEach(e => { e.position.y = .66; e.position.z = .5; head.add(e); });
@@ -111,7 +114,7 @@ export function makeChar(kind) {
   phone.add(box(.34, .62, .07, mat('#15151a', { roughness: .25 }), 0, 0, 0, .05));
   phone.add(box(.28, .54, .01, mat('#8fd0ff', { emissive: '#8fd0ff', emissiveIntensity: .8 }), 0, 0, -.042, .004));
   phone.position.set(0, -.18, .2); phone.visible = false; armR.hand.add(phone);
-  return { kind, root, body, head, eyes, brows, mouth, wrap, armL, armR, phone };
+  return { kind, legs, root, body, head, eyes, brows, mouth, wrap, armL, armR, phone };
 }
 
 // gestures: [shoulder x, shoulder z (outwards), elbow x] for left and right arm
@@ -123,7 +126,7 @@ const G = {
   cheer: [[-.3, 2.3, -.5], [-.3, 2.3, -.5]],
   shrug: [[-.2, .55, -1.5], [-.2, .55, -1.5]],
   phone: [[0, .06, -.1], [-.55, .02, -1.55]],
-  facepalm: [[0, .06, -.1], [-1.25, -.35, -2.0]],
+  facepalm: [[0, .06, -.1], [-1.3, -.38, -2.05]],
   chin: [[0, .06, -.1], [-.7, -.3, -2.1]],
 };
 export function animate(c, t, s) {

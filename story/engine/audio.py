@@ -9,7 +9,7 @@ if mode == 'voice':
     from kokoro_onnx import Kokoro
     M = os.environ.get('MODELS', '/home/claude/kit/models')
     k = Kokoro(M + '/kokoro-v1.0.onnx', M + '/voices-v1.0.bin')
-    t = 0.05; lines = []
+    INTRO = float(ep.get('intro', 6.0)); t = INTRO; lines = []
     for i, L in enumerate(ep['lines']):
         v, speed = VOICES[L['who']]
         x, sr = k.create(L.get('say', L['text']), voice=v, speed=speed, lang='en-us')
@@ -29,9 +29,9 @@ if mode == 'voice':
             d = dur * (len(c) + 3) / tot; chunks.append({'text': c, 's': round(a, 3), 'e': round(a + d, 3)}); a += d
         chunks[0]['s'] = round(cut, 3); chunks[-1]['e'] = round(start + dur + .2, 3)
         lines.append({'cut': round(cut, 3), 'start': round(start, 3), 'dur': round(dur, 3), 'amp': amp, 'chunks': chunks})
-        t = start + dur + 0.14
+        t = start + dur + L.get('hold', 0.3)
     end = t + 0.35
-    json.dump({'lines': lines, 'endStart': round(end, 3), 'duration': round(end + 3.0, 3)}, open(f'{work}/timing.json', 'w'))
+    json.dump({'intro': INTRO, 'lines': lines, 'endStart': round(end, 3), 'duration': round(end + 3.0, 3)}, open(f'{work}/timing.json', 'w'))
     print('duration', round(end + 3.0, 2))
 else:
     T = json.load(open(f'{work}/timing.json')); N = int(T['duration'] * SR); rng = np.random.default_rng(1)
@@ -51,11 +51,19 @@ else:
         if s == 'taps':
             for k in range(3): put(fx, tone(1200 + 100 * k, .06, 60), L['start'] + k * L['dur'] / 3, .3)
         if s == 'womp': t = tt(.7); put(fx, np.sign(np.sin(2 * np.pi * np.cumsum(220 - 140 * t) / SR)) * np.exp(-t * 4) * .25, L['start'] + L['dur'], .4)
-    wind = smooth(rng.standard_normal(N), 90) * (1 + .5 * np.sin(2 * np.pi * np.arange(N) / SR / 7)); fx += wind * .09
+    wind = smooth(rng.standard_normal(N), 90) * (1 + .5 * np.sin(2 * np.pi * np.arange(N) / SR / 7)); fx += wind * .06
     beat = 60 / 92; notes = [[196, 247, 294], [165, 196, 247], [131, 165, 196], [147, 185, 220]]
-    k = 0; t = 0.0
+    k = 0; t = T['intro']
     while t < T['duration']:
         ch = notes[(k // 4) % 4]; put(mu, tone(ch[0] / 2, .6, 5), t, .5 if k % 2 == 0 else .25); put(mu, tone(ch[k % 3] * 2, .5, 8), t + beat / 2, .22); t += beat; k += 1
+    I = T['intro']
+    # cinematic opening: swell, riser into the title, one deep hit
+    sw = tt(I); pad = sum(np.sin(2 * np.pi * f * sw * d) for f in (73.4, 110, 146.8, 220) for d in (1, 1.004)) / 8
+    put(mu, pad * np.minimum(1, sw / 2.5) * np.clip((I - sw) / .8, 0, 1), 0, 3.2)
+    r = tt(1.6); noise = rng.standard_normal(len(r)); put(fx, (noise - smooth(noise, 30)) * (r / 1.6) ** 3, 4.4 - 1.6, .35)
+    b = tt(1.8); put(fx, np.sin(2 * np.pi * np.cumsum(42 + 60 * np.exp(-b * 9)) / SR) * np.exp(-b * 2.4), 4.4, 1.1)
+    for k, f in enumerate([587, 740, 880, 1175]): put(mu, tone(f, 2.2, 1.8), 4.45 + .09 * k, .8)
+    for k in range(7): put(fx, smooth(rng.standard_normal(int(.09 * SR)), 25) * np.exp(-tt(.09) * 50), 2.3 + k * .33, 1.4)
     put(fx, tone(1047, 1.4, 3) + tone(1319, 1.4, 3), T['endStart'], .16)
     duck = 1 - .5 * np.clip(smooth(np.abs(vo), 4000) / .05, 0, 1)
     mix = vo + mu * .14 * duck + fx * .6
