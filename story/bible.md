@@ -21,3 +21,9 @@ Reference frames: dealership-reference.jpg (Instagram media id 18137222062759400
 Moe wants to finance a $30,000 car at $600 a month for five years ($36,000, so $6,000 is interest).
 Taz tells him to save the $600 for a year (over $7,000), buy a solid used car in cash and upgrade later.
 "No debt. No riba." Tagline: "Don't finance it. Save for it."
+
+## Cast and setting (Taz, 2026-12-13: same characters and same setting)
+- Every season uses Taz and Moe, and takes place at Big Apple Auto in snowy New York, the dealership set.
+  Scenes can use the lot, the showroom, the sales desk and the sidewalk out front.
+- New side characters are fine when the story needs one, but Taz and Moe lead.
+- Season 1 picks up right after the original dealership video.
