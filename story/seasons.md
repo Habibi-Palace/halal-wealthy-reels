@@ -11,4 +11,4 @@ One line per part: season, part, date posted, title, file, permalink. Outline ea
 7. Keys in cash: Moe buys a used car he can afford, has it checked first, and gives a little back.
 
 ## Parts
-- S1 P1 | ON HOLD, DO NOT POST | Taz rejected the first cut (voices, pacing, characters look short). No story part posts until he approves a new one.
+- S1 P1 | 2026-12-14 (NY) | The $600 problem | story/s01-p1-600-dollar-problem.mp4 | https://www.instagram.com/reel/Dg7jkiVhHqC/

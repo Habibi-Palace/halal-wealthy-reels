@@ -27,3 +27,8 @@ Taz tells him to save the $600 for a year (over $7,000), buy a solid used car in
   Scenes can use the lot, the showroom, the sales desk and the sidewalk out front.
 - New side characters are fine when the story needs one, but Taz and Moe lead.
 - Season 1 picks up right after the original dealership video.
+
+## Approved cut (Taz approved S1 P1 and said "post as is", 2026-12-14)
+- Match s01-p1: tall proportions, 6 s cinematic intro (crane, walk-up, season title), varied pauses, Kokoro am_onyx (Taz) and am_puck (Moe).
+- About 40 to 55 s. One part per New York day, so Part 2 goes out 2026-12-15 or later.
+- Taz earlier disliked these free voices. ElevenLabs is the planned upgrade once his account is connected; do not switch voices without his OK.

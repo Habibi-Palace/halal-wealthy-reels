@@ -11,3 +11,4 @@ Line fields: who (taz|moe), text (caption), say (spoken form, spell out numbers)
 gesture (idle|explain|point|raise|cheer|shrug|phone|facepalm|chin), mood (calm|happy|shocked|sheepish|confused|serious),
 pause (seconds before the line), sfx (pop|ding|thud|taps|womp), other (gesture/mood of the listener).
 From part 2 on, open with a short recap line. Voices: Taz am_onyx, Moe am_puck.
+Episode header for the intro title card: intro (6.0), season, titleTop, titleBottom, part. Each line can also set `hold` (gap after it).
