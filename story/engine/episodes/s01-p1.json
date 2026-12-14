@@ -1,0 +1,24 @@
+{
+ "title": "The 600 dollar problem",
+ "tag": "SEASON 1 · PART 1",
+ "sign": [["$30,000", 0.34, 0.42, "#1d1b16"], ["or $600/mo*", 0.68, 0.25, "#b3141f"], ["*60 months, interest applies", 0.89, 0.09, "#4a4436"]],
+ "takeaway": "Find the leak before you fill the jar.",
+ "next": "Part 2 tomorrow",
+ "lines": [
+  {"who": "moe", "shot": "two", "gesture": "cheer", "mood": "happy", "sfx": "ding", "text": "Taz! I'm ready. $600 a month, starting today.", "say": "Taz! I'm ready. Six hundred dollars a month, starting today."},
+  {"who": "taz", "shot": "medium", "gesture": "explain", "text": "That's over $7,000 in a year. I like it.", "say": "That's over seven thousand dollars in a year. I like it."},
+  {"who": "moe", "shot": "close", "gesture": "chin", "mood": "sheepish", "pause": 0.3, "text": "One small problem."},
+  {"who": "taz", "shot": "close", "mood": "serious", "text": "What problem?"},
+  {"who": "moe", "shot": "push", "gesture": "shrug", "mood": "sheepish", "pause": 0.35, "sfx": "womp", "text": "I don't have $600.", "say": "I don't have six hundred dollars."},
+  {"who": "taz", "shot": "medium", "gesture": "point", "mood": "serious", "pause": 0.5, "text": "You were about to pay the dealer $600.", "say": "You were about to pay the dealer six hundred."},
+  {"who": "moe", "shot": "close", "gesture": "facepalm", "mood": "shocked", "text": "I didn't think about that part."},
+  {"who": "taz", "shot": "low", "gesture": "explain", "text": "Good thing you didn't sign."},
+  {"who": "moe", "shot": "medium", "gesture": "shrug", "mood": "confused", "text": "So where does my money go?"},
+  {"who": "taz", "shot": "medium", "gesture": "point", "text": "Let's find out. Open your bank app."},
+  {"who": "moe", "shot": "medium", "gesture": "phone", "mood": "confused", "sfx": "taps", "text": "Food delivery. Food delivery. Food delivery.", "say": "Okay. Food delivery. Food delivery. Food delivery."},
+  {"who": "taz", "shot": "close", "mood": "serious", "text": "How much, Moe?"},
+  {"who": "moe", "shot": "close", "gesture": "phone", "mood": "sheepish", "pause": 0.3, "text": "$15. Every. Single. Night.", "say": "Fifteen dollars. Every single night."},
+  {"who": "taz", "shot": "push", "gesture": "explain", "mood": "shocked", "pause": 0.35, "sfx": "thud", "text": "Moe. That's $450 a month.", "say": "Moe. That's four hundred and fifty dollars a month."},
+  {"who": "moe", "shot": "two", "gesture": "facepalm", "mood": "sheepish", "pause": 0.4, "sfx": "pop", "other": {"gesture": "explain", "mood": "calm"}, "text": "Please don't tell my mom."}
+ ]
+}
