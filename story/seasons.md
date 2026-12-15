@@ -12,4 +12,4 @@ One line per part: season, part, date posted, title, file, permalink. Outline ea
 
 ## Parts
 - S1 P1 | 2026-12-14 (NY) | The $600 problem | story/s01-p1-600-dollar-problem.mp4 | https://www.instagram.com/reel/Dg7jkiVhHqC/
-- S1 P2 | 2026-12-15 (NY) | The leak | story/s01-p2-the-leak.mp4 | (permalink pending)
+- S1 P2 | 2026-12-15 (NY) | The leak | story/s01-p2-the-leak.mp4 | https://www.instagram.com/reel/Dg_Jx5ohS6n/
