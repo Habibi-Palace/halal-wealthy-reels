@@ -6,3 +6,4 @@
 - 2026-12-12: What if price tags showed hours instead of dollars (earning vs spending, 2026-12-12-price-tags-in-hours.mp4)
 - 2026-12-13: What if giving came first in your budget, not last (giving charity, 2026-12-13-giving-first.mp4)
 - 2026-12-14: What if twenty boxes of dates could teach you how business works (trade, ownership, profit and risk, 2026-12-14-dates-business.mp4)
+- 2026-12-15: What if every dollar had a job before the month even began (budgeting basics, 2000 payday split 1100/300/100/500, 2026-12-15-every-dollar-a-job.mp4)
