@@ -1,0 +1,138 @@
+{
+ "title": "The leak",
+ "sign": [
+  [
+   "$30,000",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "or $600/mo*",
+   0.68,
+   0.25,
+   "#b3141f"
+  ],
+  [
+   "*60 months, interest applies",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Small charges add up. Choose them on purpose.",
+ "next": "Part 3 tomorrow",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "text": "Last time: $450 a month on food delivery.",
+   "say": "Last time. four hundred and fifty dollars a month on food delivery.",
+   "pause": 0.3,
+   "hold": 0.3
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "sheepish",
+   "text": "Okay. Delivery is the big one. Is that all?",
+   "pause": 0.6,
+   "hold": 0.3
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Scroll up. Small charges hide in the list.",
+   "pause": 0.5,
+   "hold": 0.3
+  },
+  {
+   "who": "moe",
+   "shot": "medium",
+   "gesture": "phone",
+   "mood": "confused",
+   "sfx": "taps",
+   "text": "Coffee. Five dollars. Almost every workday.",
+   "say": "Coffee. Five dollars. Almost every workday.",
+   "pause": 0.9,
+   "hold": 0.4
+  },
+  {
+   "who": "taz",
+   "shot": "close",
+   "mood": "calm",
+   "text": "About twenty workdays. That's $100.",
+   "say": "About twenty workdays. That's one hundred dollars.",
+   "pause": 0.6,
+   "hold": 0.3
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "phone",
+   "mood": "shocked",
+   "sfx": "thud",
+   "text": "Wait. I'm still paying for two apps I never open.",
+   "pause": 0.9,
+   "hold": 0.4
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "text": "$15 and $12. That's $27 a month.",
+   "say": "Fifteen and twelve. That's twenty seven dollars a month.",
+   "pause": 0.5,
+   "hold": 0.3
+  },
+  {
+   "who": "moe",
+   "shot": "push",
+   "gesture": "cheer",
+   "mood": "happy",
+   "sfx": "ding",
+   "text": "So my leaks add up to $577!",
+   "say": "So my leaks add up to five hundred and seventy seven dollars!",
+   "pause": 0.8,
+   "hold": 0.6
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "Not every one has to go. Just choose on purpose.",
+   "pause": 0.7,
+   "hold": 0.3
+  },
+  {
+   "who": "moe",
+   "shot": "medium",
+   "gesture": "shrug",
+   "mood": "sheepish",
+   "sfx": "womp",
+   "text": "But money disappears the second payday hits.",
+   "pause": 0.8,
+   "hold": 0.4
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "serious",
+   "sfx": "pop",
+   "text": "Then we move it before you can spend it.",
+   "pause": 0.9,
+   "hold": 0.8
+  }
+ ],
+ "intro": 6.0,
+ "season": "SEASON 1",
+ "titleTop": "THE $600",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 2"
+}
