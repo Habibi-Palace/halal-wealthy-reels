@@ -13,4 +13,4 @@ One line per part: season, part, date posted, title, file, permalink. Outline ea
 ## Parts
 - S1 P1 | 2026-12-14 (NY) | The $600 problem | story/s01-p1-600-dollar-problem.mp4 | https://www.instagram.com/reel/Dg7jkiVhHqC/
 - S1 P2 | 2026-12-15 (NY) | The leak | story/s01-p2-the-leak.mp4 | https://www.instagram.com/reel/Dg_Jx5ohS6n/
-- S1 P3 | 2026-12-16 (NY) | Pay yourself first | story/s01-p3-pay-yourself-first.mp4 |
+- S1 P3 | 2026-12-16 (NY) | Pay yourself first | story/s01-p3-pay-yourself-first.mp4 | https://www.instagram.com/reel/DhBuZ9mixOI/
