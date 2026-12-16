@@ -1,0 +1,129 @@
+{
+ "title": "Pay yourself first",
+ "sign": [
+  [
+   "$30,000",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "or $600/mo*",
+   0.68,
+   0.25,
+   "#b3141f"
+  ],
+  [
+   "*60 months, interest applies",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Save first on payday, then spend.",
+ "next": "Part 4 tomorrow",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "medium",
+   "text": "Last time: Moe found $577 in leaks.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time. Moe found five hundred and seventy seven dollars in leaks.",
+   "gesture": "explain"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "text": "Delivery once a week now. Coffee at home. Unused apps, gone.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "gesture": "chin",
+   "mood": "happy"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "text": "Keep $100 for groceries. About $417 is free.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "say": "Keep one hundred for extra groceries. About four hundred and seventeen dollars is free.",
+   "gesture": "explain"
+  },
+  {
+   "who": "moe",
+   "shot": "push",
+   "text": "Great! I'll save whatever's left at month end!",
+   "pause": 0.45,
+   "hold": 0.2,
+   "gesture": "cheer",
+   "mood": "happy",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "close",
+   "text": "Wait until then, and it may be gone.",
+   "pause": 0.6,
+   "hold": 0.5,
+   "mood": "serious",
+   "sfx": "womp"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "text": "Open a separate account for the car. No interest.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "gesture": "point",
+   "sfx": "pop"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "text": "On payday, move $200 there first. Bills still get paid.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "say": "On payday, move two hundred dollars there first. Your bills still get paid.",
+   "gesture": "explain",
+   "mood": "serious"
+  },
+  {
+   "who": "moe",
+   "shot": "medium",
+   "text": "Two paydays a month. That's $400!",
+   "pause": 0.45,
+   "hold": 0.2,
+   "say": "Two paydays a month. That's four hundred dollars!",
+   "gesture": "phone",
+   "mood": "happy",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "text": "Wait. The goal is $600. I'm $200 short.",
+   "pause": 0.8,
+   "hold": 0.4,
+   "say": "Wait. The goal is six hundred. I'm two hundred dollars short.",
+   "gesture": "facepalm",
+   "mood": "shocked",
+   "sfx": "thud"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "text": "Look outside, Moe. That snow could be work.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "gesture": "point",
+   "mood": "calm",
+   "sfx": "pop"
+  }
+ ],
+ "intro": 6.0,
+ "season": "SEASON 1",
+ "titleTop": "THE $600",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 3"
+}
