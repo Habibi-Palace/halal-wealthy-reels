@@ -1,0 +1,140 @@
+{
+ "title": "Snow money",
+ "sign": [
+  [
+   "$30,000",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "or $600/mo*",
+   0.68,
+   0.25,
+   "#b3141f"
+  ],
+  [
+   "*60 months, interest applies",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Earn it with real work. Fill the gap.",
+ "next": "Part 5 tomorrow",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "text": "Last time: Moe was $200 short each month.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time. Moe was two hundred dollars short each month."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "sheepish",
+   "text": "I can't cut any more. Coffee is already home.",
+   "pause": 0.4,
+   "hold": 0.2
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Then earn more. Real work, honest pay.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "sfx": "pop"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "Doing what? It's freezing out there.",
+   "pause": 0.4,
+   "hold": 0.2
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "Snow. Neighbors need sidewalks cleared.",
+   "pause": 0.45,
+   "hold": 0.2
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "text": "Say $25 a sidewalk. Four a weekend is $100.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Say twenty five dollars a sidewalk. Four a weekend is one hundred dollars."
+  },
+  {
+   "who": "moe",
+   "shot": "push",
+   "gesture": "phone",
+   "mood": "happy",
+   "text": "Two weekends a month. That's $200!",
+   "pause": 0.45,
+   "hold": 0.2,
+   "say": "Two weekends a month. That's two hundred dollars!",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "Exactly the gap! $400 plus $200 is $600!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Exactly the gap! Four hundred plus two hundred is six hundred!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "idle",
+   "mood": "serious",
+   "text": "If it snows, and if people say yes. Plan for less.",
+   "pause": 0.6,
+   "hold": 0.4,
+   "sfx": "womp"
+  },
+  {
+   "who": "moe",
+   "shot": "medium",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "Got it! I'll buy a shovel tomorrow.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Got it! I'll buy a shovel tomorrow."
+  },
+  {
+   "who": "moe",
+   "shot": "push",
+   "gesture": "phone",
+   "mood": "shocked",
+   "text": "Uh oh. A text from my landlord...",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Uh oh. A text from my landlord.",
+   "sfx": "thud"
+  }
+ ],
+ "intro": 6.0,
+ "season": "SEASON 1",
+ "titleTop": "THE $600",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 4"
+}
