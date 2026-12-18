@@ -1,0 +1,143 @@
+{
+ "title": "The surprise bill",
+ "sign": [
+  [
+   "$30,000",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "or $600/mo*",
+   0.68,
+   0.25,
+   "#b3141f"
+  ],
+  [
+   "*60 months, interest applies",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "A small cushion keeps one bill from wrecking the plan.",
+ "next": "Part 6 tomorrow",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Last time: Moe's landlord texted.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time. Moe's landlord texted."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "phone",
+   "mood": "shocked",
+   "text": "I lost my key in the snow. A new lock costs $180!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "I lost my key in the snow. A new lock costs one hundred eighty dollars!",
+   "sfx": "thud"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "facepalm",
+   "mood": "sheepish",
+   "text": "That's a third of the car money!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "That's a third of my car money!"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "This is why we keep a small cushion first.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "sfx": "pop"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "A cushion? I thought every dollar goes to the car.",
+   "pause": 0.4,
+   "hold": 0.2
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "Bills show up without asking. Keep some cash apart.",
+   "pause": 0.45,
+   "hold": 0.2
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Say you set aside $500. This bill is $180, so $320 is left.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Say you set aside five hundred dollars. This bill is one hundred eighty, so three hundred twenty is left.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "And the $600 for the car stays untouched!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "And the six hundred for the car stays untouched!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "idle",
+   "mood": "serious",
+   "text": "Without it, you'd borrow, or raid your goal.",
+   "pause": 0.5,
+   "hold": 0.4,
+   "sfx": "womp"
+  },
+  {
+   "who": "moe",
+   "shot": "medium",
+   "gesture": "shrug",
+   "mood": "calm",
+   "text": "Cushion first. Got it.",
+   "pause": 0.4,
+   "hold": 0.2
+  },
+  {
+   "who": "moe",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "shocked",
+   "text": "Wait. That sign says zero down, drive today...",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Wait. That sign says zero down, drive today.",
+   "sfx": "thud"
+  }
+ ],
+ "intro": 6.0,
+ "season": "SEASON 1",
+ "titleTop": "THE $600",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 5"
+}
