@@ -1,0 +1,153 @@
+{
+ "title": "Zero down, drive today",
+ "sign": [
+  [
+   "$30,000",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "or $600/mo*",
+   0.68,
+   0.25,
+   "#b3141f"
+  ],
+  [
+   "*60 months, interest applies",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Zero down is not zero cost. Read the total first.",
+ "next": "Part 7 tomorrow",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Last time: a small cushion saved Moe's plan.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time. A small cushion saved Moe's plan."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "point",
+   "mood": "happy",
+   "text": "But look! Zero down, drive today!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "But look! Zero down, drive today!",
+   "sfx": "ding"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "I could drive that car right now!",
+   "pause": 0.4,
+   "hold": 0.2
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Zero down is not zero cost. Read the small print.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "sfx": "pop"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "It says $600 a month. I already have that.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "It says six hundred dollars a month. I already have that."
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "Count the months. Sixty months at $600 is $36,000.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "say": "Count the months. Sixty months at six hundred dollars is thirty-six thousand dollars.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "shocked",
+   "text": "For a $30,000 car?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "For a thirty thousand dollar car?",
+   "sfx": "thud"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Yes. That extra $6,000 is the interest. Riba.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Yes. That extra six thousand dollars is the interest. Riba."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "facepalm",
+   "mood": "sheepish",
+   "text": "So zero down just means I pay it later.",
+   "pause": 0.4,
+   "hold": 0.2
+  },
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "idle",
+   "mood": "serious",
+   "text": "Right. Ask for the total, not just the monthly.",
+   "pause": 0.5,
+   "hold": 0.4,
+   "sfx": "womp"
+  },
+  {
+   "who": "moe",
+   "shot": "medium",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "Got it. I'll walk away and keep saving.",
+   "pause": 0.4,
+   "hold": 0.2
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Good. Tomorrow, a car you can pay for in cash.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Good. Tomorrow, we find a car you can pay for in cash.",
+   "sfx": "ding"
+  }
+ ],
+ "intro": 6.0,
+ "season": "SEASON 1",
+ "titleTop": "THE $600",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 6"
+}

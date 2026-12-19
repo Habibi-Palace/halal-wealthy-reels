@@ -16,3 +16,4 @@ One line per part: season, part, date posted, title, file, permalink. Outline ea
 - S1 P3 | 2026-12-16 (NY) | Pay yourself first | story/s01-p3-pay-yourself-first.mp4 | https://www.instagram.com/reel/DhBuZ9mixOI/
 - S1 P4 | 2026-12-17 (NY) | Snow money | story/s01-p4-snow-money.mp4 | https://www.instagram.com/reel/DhETa5IB-iP/
 - S1 P5 | 2026-12-18 (NY) | The surprise bill | story/s01-p5-the-surprise-bill.mp4 | https://www.instagram.com/reel/DhGzmoYoHa5/
+- S1 P6 | 2026-12-19 (NY) | Zero down, drive today | story/s01-p6-zero-down.mp4 | (pending)
