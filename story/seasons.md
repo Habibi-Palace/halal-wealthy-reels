@@ -17,7 +17,7 @@ One line per part: season, part, date posted, title, file, permalink. Outline ea
 - S1 P4 | 2026-12-17 (NY) | Snow money | story/s01-p4-snow-money.mp4 | https://www.instagram.com/reel/DhETa5IB-iP/
 - S1 P5 | 2026-12-18 (NY) | The surprise bill | story/s01-p5-the-surprise-bill.mp4 | https://www.instagram.com/reel/DhGzmoYoHa5/
 - S1 P6 | 2026-12-19 (NY) | Zero down, drive today | story/s01-p6-zero-down.mp4 | https://www.instagram.com/reel/DhJYfZkq3-5/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-19)
-- S1 P7 | 2026-12-20 (NY) | Keys in cash | story/s01-p7-keys-in-cash.mp4 | (permalink pending)
+- S1 P7 | 2026-12-20 (NY) | Keys in cash | story/s01-p7-keys-in-cash.mp4 | https://www.instagram.com/reel/DhMBo2ChSMf/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-20)
 
 ## Season 2: The side-income challenge (outline, starts 2026-12-21)
 1. The extra $300: Moe wants a side income to fill his cushion; Taz asks what skill he already has.
