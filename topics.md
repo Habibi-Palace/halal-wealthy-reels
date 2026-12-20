@@ -11,4 +11,4 @@
 - 2026-12-17: What if waiting just one day could keep more money in your pocket (daily money habit, wait a day before unplanned buys, 30+45+25+60=160, buy 60, keep 100, 1200 a year, 2026-12-17-wait-one-day.mp4)
 - 2026-12-18: What if your next income started with a skill you already have (income from real work, tutoring example 2h x $20 = 40 a week, 40 weeks = 1600, two students 3200, 2026-12-18-skill-income.mp4)
 - 2026-12-19: What if ten dollars a week could change your whole year (saving math, no returns assumed, 10x52=520, 20x52=1040, 10x52x3=1560, 2026-12-19-ten-dollars-a-week.mp4)
-- 2026-12-20: What if one month of your bills was already waiting in a jar (emergency fund, one month of needs 1100, 55 a week, 10 weeks = 550, 20 weeks = 1100, under 5 months, 2026-12-20-one-month-cushion.mp4)
+- 2026-12-20: What if one month of your bills was already waiting in a jar (emergency fund, one month of needs 1100, 55 a week, 10 weeks = 550, 20 weeks = 1100, under 5 months, 2026-12-20-one-month-cushion.mp4) | IG https://www.instagram.com/reel/DhLXxWcT3BH/ | YT https://www.youtube.com/shorts/HjZhlFdKvRY
