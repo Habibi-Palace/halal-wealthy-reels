@@ -1,0 +1,148 @@
+{
+ "title": "Keys in cash",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Save first. Check it first. Pay in cash.",
+ "next": "Season 2 next week",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Last time: zero down still costs $6,000 more.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time. Zero down still costs six thousand dollars more."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "Twelve months of $600. I saved $7,200!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Twelve months of six hundred dollars. I saved seven thousand two hundred dollars!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Well done. Find a used car to pay in cash.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "sfx": "pop",
+   "say": "Well done. Find a used car you can pay for in cash."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "point",
+   "mood": "happy",
+   "text": "This one is $6,500. It looks perfect!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "This one is six thousand five hundred dollars. It looks perfect!"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "Looks are not enough. Pay a mechanic $100 to check it first.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "say": "Looks are not enough. Pay a mechanic one hundred dollars to check it first.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "shocked",
+   "text": "Worn brakes. They took $300 off: $6,200!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Worn brakes. They took three hundred dollars off. Six thousand two hundred!",
+   "sfx": "thud"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "Paid in cash. No loan!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Paid in cash. No loan!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "$7,200 minus $6,200 minus the $100 check leaves $900.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "say": "Seven thousand two hundred, minus six thousand two hundred, minus the one hundred dollar check, leaves nine hundred dollars.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "happy",
+   "text": "I'll give $100 to charity, and keep $800 as my cushion.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "I'll give one hundred dollars to charity, and keep eight hundred dollars as my cushion."
+  },
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "idle",
+   "mood": "serious",
+   "text": "No debt. No riba. Save first, check first.",
+   "pause": 0.5,
+   "hold": 0.4,
+   "sfx": "womp"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Alhamdulillah. Season 2 starts next week.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "sfx": "ding"
+  }
+ ],
+ "intro": 6.0,
+ "season": "SEASON 1",
+ "titleTop": "THE $600",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 7"
+}
