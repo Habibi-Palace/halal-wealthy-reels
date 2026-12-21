@@ -27,4 +27,4 @@ One line per part: season, part, date posted, title, file, permalink. Outline ea
 5. Tempting shortcut: an easy "double your money fast" pitch; Taz says check where the profit comes from.
 6. Tax and giving: Moe sets aside part of each job for taxes and charity before spending.
 7. The steady month: Moe's real numbers after a month; he adds to the cushion. Payoff: earn through real work, set aside first.
-- S2 P1 | 2026-12-21 (NY) | The extra $300 | story/s02-p1-the-extra-300.mp4 |
+- S2 P1 | 2026-12-21 (NY) | The extra $300 | story/s02-p1-the-extra-300.mp4 | https://www.instagram.com/reel/DhOinA7iEO0/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-21)
