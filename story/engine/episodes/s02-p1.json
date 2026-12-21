@@ -1,0 +1,138 @@
+{
+ "title": "The extra $300",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Start with a skill you already have.",
+ "next": "Part 2 tomorrow",
+ "lines": [
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "sheepish",
+   "text": "I have $800 saved. A month of bills is $1,100.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "I have eight hundred dollars saved. A month of bills is eleven hundred."
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "So you are $300 short of a full month.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "So you are three hundred dollars short of a full month.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "confused",
+   "text": "Ten weeks is $30 a week. I need extra income!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Ten weeks is thirty dollars a week. I need extra income!"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Do not chase a fast scheme. Start with a skill you already have.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "say": "Do not chase a fast scheme. Start with a skill you already have.",
+   "sfx": "pop"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "A skill? I just wash my own car every weekend.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "A skill? I just wash my own car every weekend."
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "happy",
+   "text": "Real work, honestly earned. That counts.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Real work, honestly earned. That counts."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "Wait... I can wash cars for people here!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Wait. I can wash cars for people here!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "Good idea. But count your costs before you set a price.",
+   "pause": 0.45,
+   "hold": 0.2,
+   "say": "Good idea. But count your costs before you set a price.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "shocked",
+   "text": "Costs? Soap and sponges cost money too?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Costs? Soap and sponges cost money too?",
+   "sfx": "thud"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Tomorrow, your first customer. Alhamdulillah.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Tomorrow, your first customer. Alhamdulillah.",
+   "sfx": "ding"
+  }
+ ],
+ "intro": 6.0,
+ "season": "SEASON 2",
+ "titleTop": "THE SIDE-INCOME",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 1"
+}
