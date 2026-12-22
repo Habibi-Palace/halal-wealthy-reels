@@ -1,0 +1,138 @@
+{
+ "title": "First customer",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Count your costs before you set a price.",
+ "next": "Part 3 tomorrow",
+ "lines": [
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "sheepish",
+   "text": "Last time: I am $300 short, so I will wash cars.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time: I am three hundred dollars short, so I will wash cars."
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Good. Now count what one wash costs you.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Good. Now count what one wash costs you.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "confused",
+   "text": "Soap $9, sponges $6, towels $9. That is $24!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Soap nine dollars, sponges six dollars, towels nine dollars. That is twenty four dollars!",
+   "sfx": "thud"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "How many washes will that last?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "How many washes will that last?"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "happy",
+   "text": "About 12. So $24 divided by 12 is $2 a wash.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "About twelve. So twenty four dollars divided by twelve is two dollars a wash.",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "happy",
+   "text": "Now you know your real cost. That is honest business.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Now you know your real cost. That is honest business."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "Sir! Want your car washed? Fifteen dollars!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Sir! Want your car washed? Fifteen dollars!",
+   "sfx": "pop"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "One more cost to think about: your time.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "One more cost to think about: your time."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "shocked",
+   "text": "My time? But a customer just said yes!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "My time? But a customer just said yes!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Then wash it well. Tomorrow, the slow week.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Then wash it well. Tomorrow, the slow week.",
+   "sfx": "ding"
+  }
+ ],
+ "intro": 6.0,
+ "season": "SEASON 2",
+ "titleTop": "THE SIDE-INCOME",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 2"
+}
