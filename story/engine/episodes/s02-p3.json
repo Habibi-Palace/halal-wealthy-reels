@@ -1,0 +1,147 @@
+{
+ "title": "The slow week",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Plan on a slow week, not the best one.",
+ "next": "Part 4 tomorrow",
+ "lines": [
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "sheepish",
+   "text": "Last time: I count my costs. One wash costs $2.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time: I counted my costs. One wash costs two dollars."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "shocked",
+   "text": "Week one: 4 washes, $52 left. This week: 1 wash. $13!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Week one: four washes, fifty two dollars left. This week: one wash. Thirteen dollars!",
+   "sfx": "womp"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Income moves up and down. That is normal.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Income moves up and down. That is normal.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "facepalm",
+   "mood": "confused",
+   "text": "But I need $30 a week! I am behind!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "But I need thirty dollars a week! I am behind!"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "So do not plan on your best week. Plan on less.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "So do not plan on your best week. Plan on less."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "happy",
+   "text": "Fifty two plus thirteen, divided by two, is $32.50.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Fifty two plus thirteen, divided by two, is thirty two dollars and fifty cents.",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Good. Now plan on $20 a week, and be happy with extra.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Good. Now plan on twenty dollars a week, and be happy with extra."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "sheepish",
+   "text": "Ten weeks at $20 is $200. That is not $300.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Ten weeks at twenty dollars is two hundred dollars. That is not three hundred.",
+   "sfx": "thud"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "Then you need a longer plan, or a better price.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Then you need a longer plan, or a better price."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shocked",
+   "mood": "shocked",
+   "text": "A better price? Tell me tomorrow!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "A better price? Tell me tomorrow!"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Tomorrow, we fix your price.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Tomorrow, we fix your price.",
+   "sfx": "ding"
+  }
+ ],
+ "intro": 6.0,
+ "season": "SEASON 2",
+ "titleTop": "THE SIDE-INCOME",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 3"
+}
