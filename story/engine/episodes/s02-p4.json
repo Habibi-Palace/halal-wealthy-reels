@@ -1,0 +1,168 @@
+{
+ "title": "Price it right",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Count your time and supplies, then set the price.",
+ "next": "Part 5 tomorrow",
+ "lines": [
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "sheepish",
+   "text": "Last time: plan on less than my best week.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time: plan on less than my best week."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "happy",
+   "text": "So I charged $5 a wash. Cheap, right?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "So I charged five dollars a wash. Cheap, right?",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Cheap for them. Count what it costs you.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Cheap for them. Count what it costs you.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "Supplies are $2. A wash takes one hour.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Supplies are two dollars. A wash takes one hour."
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "So $5 minus $2 leaves $3 for an hour of work.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "So five dollars minus two dollars leaves three dollars for an hour of work."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "facepalm",
+   "mood": "shocked",
+   "text": "Three dollars an hour?! That is less than I thought!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Three dollars an hour?! That is less than I thought!",
+   "sfx": "womp"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Your time counts. Pick what an hour is worth to you.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Your time counts. Pick what an hour is worth to you."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "happy",
+   "text": "Say $10. Then $2 plus $10 is $12 a wash.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Say ten dollars. Then two dollars plus ten dollars is twelve dollars a wash.",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "raise",
+   "mood": "serious",
+   "text": "Check what neighbors charge first. Be fair, and honest.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Check what neighbors charge first. Be fair, and honest."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "sheepish",
+   "text": "Two washes a week at $10 left is $20. Ten weeks, $200.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Two washes a week at ten dollars left is twenty dollars. Ten weeks, two hundred dollars.",
+   "sfx": "thud"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Better than $60 at the old price. Keep going.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Better than sixty dollars at the old price. Keep going."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shocked",
+   "mood": "shocked",
+   "text": "A man at the lot says he can double my money!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "A man at the lot says he can double my money!"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Tomorrow, ask where the profit comes from.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Tomorrow, ask where the profit comes from.",
+   "sfx": "ding"
+  }
+ ],
+ "intro": 6.0,
+ "season": "SEASON 2",
+ "titleTop": "THE SIDE-INCOME",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 4"
+}
