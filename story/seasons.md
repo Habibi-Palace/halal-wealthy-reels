@@ -31,4 +31,4 @@ One line per part: season, part, date posted, title, file, permalink. Outline ea
 - S2 P2 | 2026-12-22 (NY) | First customer | story/s02-p2-first-customer.mp4 | https://www.instagram.com/reel/DhRG0MpBELT/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-22)
 - S2 P3 | 2026-12-23 (NY) | The slow week | story/s02-p3-the-slow-week.mp4 | https://www.instagram.com/reel/DhTr4lxhAHt/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-23)
 - S2 P4 | 2026-12-24 (NY) | Price it right | story/s02-p4-price-it-right.mp4 | https://www.instagram.com/reel/DhWQoCRBueD/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-24)
-- S2 P5 | 2026-12-25 (NY) | Tempting shortcut | story/s02-p5-tempting-shortcut.mp4 | (posting)
+- S2 P5 | 2026-12-25 (NY) | Tempting shortcut | story/s02-p5-tempting-shortcut.mp4 | https://www.instagram.com/reel/DhY1VzhyDiP/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-25)
