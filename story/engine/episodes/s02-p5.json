@@ -1,0 +1,166 @@
+{
+ "title": "Tempting shortcut",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Real profit comes from real work. Ask where it comes from.",
+ "next": "Part 6 tomorrow",
+ "intro": 6.0,
+ "season": "SEASON 2",
+ "titleTop": "THE SIDE-INCOME",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 5",
+ "lines": [
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "Last time: a man said he can double my money.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time: a man said he can double my money."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "explain",
+   "mood": "happy",
+   "text": "Give him $100 now, get $200 back in a month!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Give him one hundred dollars now, get two hundred back in a month!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "That is 100 percent in one month. Who pays it?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "That is one hundred percent in one month. Who pays it?",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "sheepish",
+   "text": "He says, trust me. It is a secret.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "He says, trust me. It is a secret."
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "No one can promise a profit. Ask where it comes from.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "No one can promise a profit. Ask where it comes from."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "Where profit comes from? Like, what is he selling?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Where profit comes from? Like, what is he selling?"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Real profit comes from real work or real trade.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Real profit comes from real work or real trade."
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "If he cannot show it, or shares no risk, walk away.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "If he cannot show it, or shares no risk, walk away."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "facepalm",
+   "mood": "sheepish",
+   "text": "My $200 from washing took ten weeks of work.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "My $200 from washing took ten weeks of work."
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "idle",
+   "mood": "calm",
+   "text": "Then protect it. Earned money deserves a plan.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Then protect it. Earned money deserves a plan."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "I keep my $100. No secret deals for me!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "I keep my one hundred dollars. No secret deals for me!",
+   "sfx": "pop"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "But Taz, do I owe taxes on my washes?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "But Taz, do I owe taxes on my washes?"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Good question. Tomorrow: set aside first.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Good question. Tomorrow: set aside first.",
+   "sfx": "ding"
+  }
+ ]
+}
