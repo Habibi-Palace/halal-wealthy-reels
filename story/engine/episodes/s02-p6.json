@@ -1,0 +1,166 @@
+{
+ "title": "Tax and giving",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Set aside for taxes and giving first. Then spend what is left.",
+ "next": "Part 7 tomorrow",
+ "intro": 6.0,
+ "season": "SEASON 2",
+ "titleTop": "THE SIDE-INCOME",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 6",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "calm",
+   "text": "Last time: Moe asked if he owes taxes on his washes.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time: Moe asked if he owes taxes on his washes."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "explain",
+   "mood": "happy",
+   "text": "This month I earned $200! Time to spend it!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "This month I earned 200 dollars! Time to spend it!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Wait. Set some aside first, before you spend.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Wait. Set some aside first, before you spend.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "confused",
+   "text": "Set aside for what?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Set aside for what?"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Taxes come first. Rules differ by place, so ask a tax professional.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Taxes come first. Rules differ by place, so ask a tax professional."
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "As an example, say 20 percent. On $200, that is $40.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "As an example, say twenty percent. On 200 dollars, that is 40 dollars."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "facepalm",
+   "mood": "sheepish",
+   "text": "So $40 is not mine to spend.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "So 40 dollars is not mine to spend."
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Then give. Say 5 percent, $10, to charity.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Then give. Say five percent, 10 dollars, to charity."
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Giving first keeps your heart in check. Do it by plan, not by mood.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Giving first keeps your heart in check. Do it by plan, not by mood."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "happy",
+   "text": "$200 minus $40 minus $10 leaves $150.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "200 minus 40 minus 10 leaves 150 dollars.",
+   "sfx": "pop"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Yes. Taxes and giving first, then spend what is left.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Yes. Taxes and giving first, then spend what is left."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "But what do I do with my $150?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "But what do I do with my 150 dollars?"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Good question. Tomorrow: your real numbers.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Good question. Tomorrow: your real numbers.",
+   "sfx": "ding"
+  }
+ ]
+}
