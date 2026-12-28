@@ -1,0 +1,147 @@
+{
+ "title": "The steady month",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Earn through real work. Set aside first. Then add to your cushion.",
+ "next": "New season next week",
+ "intro": 6.0,
+ "season": "SEASON 2",
+ "titleTop": "THE SIDE-INCOME",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 7",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "calm",
+   "text": "Last time: Moe set aside taxes and giving first.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time: Moe set aside taxes and giving first."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "explain",
+   "mood": "happy",
+   "text": "One month of real work. I earned $200!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "One month of real work. I earned 200 dollars!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Taxes $40, giving $10. What is left?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Taxes 40 dollars, giving 10 dollars. What is left?",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "happy",
+   "text": "$200 minus $40 minus $10 is $150.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "200 minus 40 minus 10 is 150 dollars.",
+   "sfx": "pop"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Some months will be slower, so do not spend all of it.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Some months will be slower, so do not spend all of it."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "confused",
+   "text": "So what do I do with the $150?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "So what do I do with the 150 dollars?"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Add $100 to your cushion. Keep $50 for yourself.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Add 100 dollars to your cushion. Keep 50 dollars for yourself."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "$100 a month. Three months is $300!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "100 dollars a month. Three months is 300 dollars!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "low",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "If months stay like this. Plan on less, to be safe.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "If months stay like this. Plan on less, to be safe."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "happy",
+   "text": "So earn with real work, set aside first, then save.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "So earn with real work, set aside first, then save."
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Exactly. Small steady steps. Not financial advice.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Exactly. Small steady steps. Not financial advice.",
+   "sfx": "ding"
+  }
+ ]
+}
