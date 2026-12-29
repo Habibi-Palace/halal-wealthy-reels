@@ -34,3 +34,13 @@ One line per part: season, part, date posted, title, file, permalink. Outline ea
 - S2 P5 | 2026-12-25 (NY) | Tempting shortcut | story/s02-p5-tempting-shortcut.mp4 | https://www.instagram.com/reel/DhY1VzhyDiP/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-25)
 - S2 P6 | 2026-12-26 (NY) | Tax and giving | story/s02-p6-tax-and-giving.mp4 | https://www.instagram.com/reel/DhbaSVMhIJb/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-26)
 - S2 P7 | 2026-12-28 (NY) | The steady month | story/s02-p7-the-steady-month.mp4 | https://www.instagram.com/reel/DhgjsbdACHX/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-28)
+
+## Season 3: The budget challenge (outline, starts 2026-12-29)
+1. The vanishing paycheck: Moe's $2,400 is nearly gone by the 20th; Taz says write down every dollar for a week.
+2. Write it all down: they add up a week of small spending and find where it went.
+3. Needs and wants: sorting spending into needs, wants and saving, with an example split.
+4. Give every dollar a job: Moe plans next month on paper before it starts.
+5. The big sale: a sale sign tempts Moe; Taz asks if it was already in the plan.
+6. A friend asks for a loan: help only with what you can afford to give, and write the terms down.
+7. The budget review: Moe's real month against his plan; adjust, do not quit. Payoff: plan first, track it, adjust.
+- S3 P1 | 2026-12-29 (NY) | The vanishing paycheck | story/s03-p1-vanishing-paycheck.mp4 | (posting)

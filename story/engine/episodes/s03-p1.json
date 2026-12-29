@@ -1,0 +1,156 @@
+{
+ "title": "The vanishing paycheck",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Know where it goes before you plan where it goes.",
+ "next": "Part 2 tomorrow",
+ "intro": 6.0,
+ "season": "SEASON 3",
+ "titleTop": "THE BUDGET",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 1",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "calm",
+   "text": "Moe, it is the twentieth. Where is your paycheck?",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Moe, it is the twentieth. Where is your paycheck?"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "shocked",
+   "text": "Gone! I got $2,400 on the first.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Gone! I got 2 thousand 400 dollars on the first.",
+   "sfx": "womp"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "And your account says?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "And your account says?"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "facepalm",
+   "mood": "sheepish",
+   "text": "$150. With 10 days to go.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "150 dollars. With 10 days to go."
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "$150 over 10 days is $15 a day.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "150 dollars over 10 days is 15 dollars a day.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "confused",
+   "text": "But $2,250 went out in 20 days?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "But 2 thousand 250 dollars went out in 20 days?"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "explain",
+   "mood": "confused",
+   "text": "I did not buy anything big!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "I did not buy anything big!"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Small things you never wrote down add up.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Small things you never wrote down add up."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "So what do I do?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "So what do I do?"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "This week, write down every dollar you spend.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "This week, write down every dollar you spend."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "shocked",
+   "text": "Every dollar? Even snacks?!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Every dollar? Even snacks?!",
+   "sfx": "pop"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Especially snacks. Not financial advice.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Especially snacks. Not financial advice.",
+   "sfx": "ding"
+  }
+ ]
+}
