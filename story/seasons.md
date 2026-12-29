@@ -43,4 +43,4 @@ One line per part: season, part, date posted, title, file, permalink. Outline ea
 5. The big sale: a sale sign tempts Moe; Taz asks if it was already in the plan.
 6. A friend asks for a loan: help only with what you can afford to give, and write the terms down.
 7. The budget review: Moe's real month against his plan; adjust, do not quit. Payoff: plan first, track it, adjust.
-- S3 P1 | 2026-12-29 (NY) | The vanishing paycheck | story/s03-p1-vanishing-paycheck.mp4 | (posting)
+- S3 P1 | 2026-12-29 (NY) | The vanishing paycheck | story/s03-p1-vanishing-paycheck.mp4 | https://www.instagram.com/reel/DhjIZgwKCZF/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-29)
