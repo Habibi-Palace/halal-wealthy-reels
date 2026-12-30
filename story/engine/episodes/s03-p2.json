@@ -1,0 +1,146 @@
+{
+ "title": "Write it all down",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "What you write down, you can change.",
+ "next": "Part 3 tomorrow",
+ "intro": 6.0,
+ "season": "SEASON 3",
+ "titleTop": "THE BUDGET",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 2",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "idle",
+   "mood": "calm",
+   "text": "Last time: $150 left for 10 days.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time: 150 dollars left for 10 days."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "I wrote down everything. Look!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "I wrote down everything. Look!",
+   "sfx": "pop"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Coffee, 4 times at $5 is $20.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Coffee, 4 times at 5 dollars is 20 dollars.",
+   "sfx": "taps"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "sheepish",
+   "text": "Snacks, 6 times at $3 is $18.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Snacks, 6 times at 3 dollars is 18 dollars."
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Delivery, 2 times at $15 is $30.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Delivery, 2 times at 15 dollars is 30 dollars."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "facepalm",
+   "mood": "shocked",
+   "text": "That is $68 in one week?!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "That is 68 dollars in one week?!",
+   "sfx": "womp"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "Four weeks makes $272 a month.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Four weeks makes 272 dollars a month."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "sheepish",
+   "text": "I never noticed it leaving.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "I never noticed it leaving."
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "That is why we write it down.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "That is why we write it down."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "confused",
+   "text": "So I stop buying everything?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "So I stop buying everything?"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "No. First we sort what matters. Not financial advice.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "No. First we sort what matters. Not financial advice.",
+   "sfx": "ding"
+  }
+ ]
+}
