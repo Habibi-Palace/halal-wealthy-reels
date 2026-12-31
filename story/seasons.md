@@ -45,3 +45,4 @@ One line per part: season, part, date posted, title, file, permalink. Outline ea
 7. The budget review: Moe's real month against his plan; adjust, do not quit. Payoff: plan first, track it, adjust.
 - S3 P1 | 2026-12-29 (NY) | The vanishing paycheck | story/s03-p1-vanishing-paycheck.mp4 | https://www.instagram.com/reel/DhjIZgwKCZF/ | YouTube: not uploaded (quota exceeded 429 on 2026-12-29)
 - S3 P2 | 2026-12-30 (NY) | Write it all down | story/s03-p2-write-it-all-down.mp4 | https://www.instagram.com/reel/DhltcdUsL9Y/ | YouTube: not uploaded (quota exceeded 403 on 2026-12-30, channel could not be checked)
+- S3 P3 | 2026-12-31 (NY) | Needs and wants | story/s03-p3-needs-and-wants.mp4 | (posting)

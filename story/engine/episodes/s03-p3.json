@@ -1,0 +1,147 @@
+{
+ "title": "Needs and wants",
+ "sign": [
+  [
+   "$6,500",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "used. checked first.",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "pay cash, no loan",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Sort it first: needs, wants, saving.",
+ "next": "Part 4 tomorrow",
+ "intro": 6.0,
+ "season": "SEASON 3",
+ "titleTop": "THE BUDGET",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 3",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "idle",
+   "mood": "calm",
+   "text": "Last time: $272 a month vanished.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time: 272 dollars a month vanished."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "sheepish",
+   "text": "So which spending is okay?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "So which spending is okay?",
+   "sfx": "pop"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Three groups. Needs, wants, saving.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Three groups. Needs, wants, saving."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "What counts as a need?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "What counts as a need?"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Rent, food, the bus pass. Must pay.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Rent, food, the bus pass. Must pay."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "cheer",
+   "mood": "happy",
+   "text": "And wants? Coffee and delivery!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "And wants? Coffee and delivery!",
+   "sfx": "taps"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "serious",
+   "text": "Yes. Fine in small amounts. Not first.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Yes. Fine in small amounts. Not first."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "raise",
+   "mood": "confused",
+   "text": "Does it have a set split?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Does it have a set split?"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "One example: $1,200 needs, $720 wants, $480 saving.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "One example: 1,200 dollars needs, 720 dollars wants, 480 dollars saving.",
+   "sfx": "ding"
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "facepalm",
+   "mood": "shocked",
+   "text": "My rent alone is more than that!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "My rent alone is more than that!",
+   "sfx": "womp"
+  },
+  {
+   "who": "taz",
+   "shot": "push",
+   "gesture": "point",
+   "mood": "serious",
+   "text": "Then we look closer. Not financial advice.",
+   "pause": 0.8,
+   "hold": 0.8,
+   "say": "Then we look closer. Not financial advice.",
+   "sfx": "ding"
+  }
+ ]
+}
