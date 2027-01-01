@@ -1,0 +1,136 @@
+{
+ "title": "Give every dollar a job",
+ "sign": [
+  [
+   "$2,400",
+   0.34,
+   0.42,
+   "#1d1b16"
+  ],
+  [
+   "every dollar gets a job",
+   0.68,
+   0.22,
+   "#b3141f"
+  ],
+  [
+   "plan it before it starts",
+   0.89,
+   0.09,
+   "#4a4436"
+  ]
+ ],
+ "takeaway": "Plan every dollar before the month starts.",
+ "next": "Part 5 tomorrow",
+ "intro": 6.0,
+ "season": "SEASON 3",
+ "titleTop": "THE BUDGET",
+ "titleBottom": "CHALLENGE",
+ "part": "PART 4",
+ "lines": [
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "idle",
+   "mood": "calm",
+   "text": "Last time: needs, wants, saving.",
+   "pause": 0.3,
+   "hold": 0.2,
+   "say": "Last time: needs, wants, saving."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shrug",
+   "mood": "sheepish",
+   "text": "Okay, but the month is starting.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Okay, but the month is starting.",
+   "sfx": "pop"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Plan it on paper first. Every dollar gets a job.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Plan it on paper first. Every dollar gets a job."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "chin",
+   "mood": "confused",
+   "text": "Even the leftover bits?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Even the leftover bits?"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "point",
+   "mood": "calm",
+   "text": "Rent $1,300, food $350, bus $100.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Rent 1,300 dollars, food 350 dollars, bus 100 dollars.",
+   "sfx": "taps"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Wants $200, giving $50, saving $400.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Wants 200 dollars, giving 50 dollars, saving 400 dollars."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "raise",
+   "mood": "happy",
+   "text": "That adds up to $2,400. Nothing left over!",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "That adds up to 2,400 dollars. Nothing left over!",
+   "sfx": "ding"
+  },
+  {
+   "who": "taz",
+   "shot": "close",
+   "gesture": "idle",
+   "mood": "serious",
+   "text": "Zero left to guess with. That is the point.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Zero left to guess with. That is the point."
+  },
+  {
+   "who": "moe",
+   "shot": "close",
+   "gesture": "shocked",
+   "mood": "shocked",
+   "text": "Wait. What is that sign in the window?",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Wait. What is that sign in the window?",
+   "sfx": "pop"
+  },
+  {
+   "who": "taz",
+   "shot": "medium",
+   "gesture": "explain",
+   "mood": "calm",
+   "text": "Plans change. Adjust it. Not financial advice.",
+   "pause": 0.4,
+   "hold": 0.2,
+   "say": "Plans change. Adjust it. Not financial advice."
+  }
+ ]
+}
